@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
-body {
-    background-color: skyblue;
+@theme {
+    --color-fond: #020617;
+    --color-texte: #e2e8f0;
+    --color-discret: #94a3b8;
+    --color-accent: #22d3ee;
+    --color-accent2: #a78bfa;
 }
